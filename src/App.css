@@ -1,0 +1,46 @@
+
+.app {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.student-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.student-card {
+  padding: 24px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.student-card h2 {
+  margin-top: 0;
+  color: #222;
+}
+
+.student-card p {
+  color: #666;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .student-container {
+    grid-template-columns: 1fr;
+  }
+}
